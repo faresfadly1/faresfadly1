@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  🎓 I'm currently studying for my Bachelor at Ostim Teknik University, Department of Software Engineering<br>
-  💻 I love writing code and learn anythings about it<br>
-  💰 I'm currently learning how to build E-Commerce Website with Django<br>
+  🎓 I'm a final-year Software Engineering student at OSTİM Technical University in Ankara<br>
+  💼 I work there as an IT intern in software development, with Odoo, Python, Vue.js and TypeScript<br>
+  💻 I build web apps and work on AI for document search and 5G energy efficiency<br>
   🎯 How to reach me: <a href="mailto:fadlyfares0@gmail.com">fadlyfares0@gmail.com</a>
 </p>
 
@@ -30,19 +30,23 @@
 
 **Languages**
 
-<code>Python</code> · <code>JavaScript</code> · <code>Java</code> · <code>SQL</code>
+<code>Python</code> · <code>TypeScript</code> · <code>JavaScript</code> · <code>Java</code> · <code>SQL</code>
 
 **AI & Data**
 
-<code>TensorFlow</code> · <code>Scikit-Learn</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Power BI</code>
+<code>LLMs</code> · <code>RAG</code> · <code>QLoRA</code> · <code>OpenCV</code> · <code>YOLOv8</code> · <code>TensorFlow</code> · <code>Scikit-Learn</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Power BI</code>
+
+**Backend & Databases**
+
+<code>FastAPI</code> · <code>Node.js</code> · <code>Odoo</code> · <code>PostgreSQL</code> · <code>pgvector</code> · <code>Supabase</code>
 
 **Automation & Infrastructure**
 
-<code>Flowise</code> · <code>n8n</code> · <code>Kafka</code> · <code>Docker</code> · <code>Git</code>
+<code>Docker</code> · <code>GitHub Actions</code> · <code>Playwright</code> · <code>Git</code> · <code>Flowise</code> · <code>n8n</code> · <code>Kafka</code>
 
 **Frontend & UX**
 
-<code>HTML</code> · <code>CSS</code> · <code>Flutter</code> · <code>Unity</code>
+<code>React</code> · <code>Next.js</code> · <code>Vue.js</code> · <code>Tailwind</code> · <code>HTML</code> · <code>CSS</code> · <code>Flutter</code> · <code>Unity</code>
 
 <details>
 <summary>📦 <strong>Extended Toolbox</strong></summary>
@@ -56,29 +60,36 @@
 
 ## 🎯 Focus Areas
 
-- 🤖 AI-powered automation workflows with Flowise & n8n
-- 💬 Conversational agents featuring voice interfaces and intelligent routing
-- 📊 Data extraction pipelines for news, social, and enterprise knowledge bases
-- 🎨 UI/UX design for AI-centric dashboards and decision support tools
-- 🔒 Secure, scalable deployments for globally distributed teams
+- 🤖 Document search with RAG: answers that point to the page they come from
+- 📡 Energy efficiency and load balancing in 5G networks, tested in simulation
+- 🧪 Honest evaluation: tests on data that the system has not seen before
+- 🎨 Clear dashboards for monitoring and decision support
+- 🔒 Web security: account isolation, consent and safe defaults
 
 ---
 
 ## 🚀 What I'm Building
 
-- ⚙️ Scaling Flowise + n8n pipelines that launch blog content, sync data, and alert stakeholders automatically.
-- 🗣️ Experimenting with multi-modal chat experiences that blend voice, text, and live retrieval for richer conversations.
-- 🧠 Iterating on data extraction bots to keep YouTube, Google News, and LinkedIn dashboards fresh with actionable insights.
-- 👨‍💻 Crafting interface concepts for AI copilots that feel intuitive, responsive, and human-friendly.
+- 🎓 **[ScholarAI](https://github.com/faresfadly1/ScholarAI)** checks scholarship requirements against your documents and links each match to its source page. [Open the site](https://scholarai-indol.vercel.app)
+- 📡 **[Green5G AI](https://github.com/faresfadly1/Green5G-AI-Portfolio)** is a team research project: when can a 5G base station sleep, and where should the next phone connect? Tested in a simulated lab.
+- 🛡️ **[DetectionForge](https://github.com/faresfadly1/DetectionForge-Portfolio)** connects devices to a security dashboard and tests detection rules. The repository shows the design and screenshots.
+- 🎬 **[Luma Cinema](https://github.com/faresfadly1/luma-cinema)** lets you see the screen from your seat in 3D before you book. [Try it](https://faresfadly1.github.io/luma-cinema)
+- 🍲 **[HomeTaste](https://github.com/faresfadly1/HomeTaste)** is a marketplace for home-cooked meals, with views for customers, cooks, drivers and admins.
+- 🏫 **[Xrevia LMS](https://github.com/faresfadly1/Xrevia-LMS)** is a learning platform for universities, built with Odoo and Vue.
+- 👁️ **[Exam Monitor](https://github.com/faresfadly1/exam-monitor)** is a computer vision prototype that marks moments in an exam video for a person to review.
 
 ---
 
 ## 🏅 Certifications
 
-- Cisco – Introduction to Cybersecurity (2023-2024)
+- Cisco – Network Defense (2026)
 - Cisco – Python Essentials 1 (June 2025)
-- DataCamp – Data Engineering Track (2024)
+- Cisco – Introduction to Cybersecurity (2023-2024)
+- DataCamp – Preprocessing for Machine Learning in Python (2026)
 - DataCamp – AI Fundamentals (January 2025)
+- DataCamp – LLM Concepts (2025)
+- DataCamp – Data Engineering Track (2024)
+- DataCamp – Intermediate SQL (2024)
 
 ---
 
@@ -103,7 +114,7 @@
   <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/>
 </p>
 
